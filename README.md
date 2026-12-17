@@ -52,3 +52,17 @@ See [Data Attribution and Licensing](DATA_ATTRIBUTION.md)
 for source information, licensing conditions and
 research-use limitations.
 
+
+## Licensing
+
+Original research software:
+[MIT License](LICENSE).
+
+See [LICENSING.md](LICENSING.md) for licensing scope
+and [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md)
+for NHS England data attribution.
+
+## Citation
+
+See [CITATION.cff](CITATION.cff) for academic citation
+information.
