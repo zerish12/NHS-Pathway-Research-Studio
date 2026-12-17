@@ -42,3 +42,13 @@ V1 user runtime and 45-case R reference suite passed on Mac; original engine unc
 
 ## Remaining research
 Comprehensive mathematical competitor audit, independently validated gross-adjustment bounds, full time-expanded intermediate stock constraints, uncertainty-aware calibrated sequential decision rules, optimal multi-query information acquisition with costs, multi-year/provider continuity audit and linked-data external validation. No claim of methodological novelty or journal acceptance. Research software, not NHS endorsed or approved for clinical decisions.
+
+## Data provenance and attribution
+
+The application uses published NHS England
+referral-to-treatment aggregate statistics.
+
+See [Data Attribution and Licensing](DATA_ATTRIBUTION.md)
+for source information, licensing conditions and
+research-use limitations.
+
