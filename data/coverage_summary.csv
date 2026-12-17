@@ -1,0 +1,12 @@
+metric,value
+months,19
+start,2025-04
+end,2026-10
+raw_rows,3462294
+provider_part_records,36993
+distinct_provider_codes,560
+complete_transitions,8023
+nonzero_residuals,7935
+V1_records_identical,6084
+independent_workbook_new_period_matches_pilot,1553
+independent_workbook_incomplete_matches_pilot,524

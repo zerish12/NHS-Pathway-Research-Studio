@@ -1,0 +1,12 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+.env.*
+*.pem
+*.key
+*.zip
+rsconnect/
+__pycache__/
