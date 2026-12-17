@@ -1,0 +1,43 @@
+name: Research Validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  numerical-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.1'
+          use-public-rspm: true
+
+      - name: Install dependencies
+        run: |
+          Rscript -e 'install.packages("pak")'
+          Rscript -e 'pak::pkg_install(readLines(".github/r-dependencies.txt"))'
+
+      - name: Verify baseline engine
+        run: Rscript tests/test_R.R
+
+      - name: Verify version 2 engine
+        run: Rscript tests/test_v2_R.R
+
+      - name: Verify version 2.1 research features
+        run: Rscript tests/test_v21_R.R
+
+      - name: Record computational environment
+        run: Rscript -e 'sessionInfo()'

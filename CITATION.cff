@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it as follows."
+title: "NHS Pathway Research Studio"
+type: software
+version: "2.1.0"
+authors:
+  - family-names: "Khan"
+    given-names: "Muhammad Zahir"
+    orcid: "https://orcid.org/0009-0005-7645-8960"
+repository-code: "https://github.com/zerish12/NHS-Pathway-Research-Studio"
+abstract: "Interactive statistical research software investigating partial identification of NHS referral-to-treatment pathway outcomes, constrained optimisation, robustness to unobserved sources, longitudinal uncertainty monitoring and the value of additional aggregate information."
+keywords:
+  - applied-statistics
+  - partial-identification
+  - uncertainty-quantification
+  - NHS
+  - healthcare-analytics
+  - constrained-optimisation
+  - reproducible-research
+  - R-Shiny

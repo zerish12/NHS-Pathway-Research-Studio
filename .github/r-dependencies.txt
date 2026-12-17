@@ -1,0 +1,6 @@
+ggplot2
+lpSolve
+plotly
+scales
+shiny
+zip
